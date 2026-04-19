@@ -1,8 +1,8 @@
 import { NextConfig } from 'next';
-import { isProduction } from './src/lib/config/constants';
 
 const nextConfig: NextConfig = {
-  output: isProduction ? 'standalone' : undefined,
+  output: 'export',
+  // basePath: '',
   reactCompiler: true,
   headers: async () => {
     return [

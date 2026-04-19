@@ -11,8 +11,9 @@ const livvic = Livvic({
 });
 
 export const metadata: Metadata = {
-  title: 'portfolio',
-  description: 'portfolio for rahuley',
+  title: 'Rahul — Fullstack Developer',
+  description:
+    'Fullstack developer with 3+ years building production web applications. Based in Kathmandu, Nepal.',
 };
 
 export default function RootLayout({
@@ -23,9 +24,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning={true}>
       <body className={`${livvic.variable} bg-light dark:bg-dark antialiased`}>
-        <RootProvider>
-          {children}
-        </RootProvider>
+        <RootProvider>{children}</RootProvider>
       </body>
     </html>
   );
